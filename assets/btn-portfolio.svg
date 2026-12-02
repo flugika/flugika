@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="213" height="64" viewBox="0 0 213 64" role="img" aria-labelledby="t d"><title id="t">Portfolio</title><desc id="d">Portfolio</desc><style>@font-face{font-family:'g500';font-style:normal;font-weight:100 900;src:url(data:font/woff2;base64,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) format('woff2')}
+@keyframes rv{from{opacity:0;transform:translateY(18px);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
+.rv{animation:rv 1.5s cubic-bezier(.16,1,.3,1) var(--d,0s) backwards}
+@keyframes fd{from{opacity:0}to{opacity:1}}
+.fd{animation:fd 1.4s ease-out var(--d,0s) backwards}
+@keyframes dr{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.dr{stroke-dasharray:1;animation:dr 2s cubic-bezier(.5,0,.2,1) var(--d,0s) backwards}
+@keyframes sp{to{transform:rotate(360deg)}}
+.sp{transform-box:fill-box;transform-origin:center;animation:sp var(--t,60s) linear infinite}
+.spr{animation-direction:reverse}
+@keyframes tw{0%,100%{opacity:.1}50%{opacity:.9}}
+.tw{animation:tw var(--t,5s) ease-in-out var(--d,0s) infinite}
+@keyframes br{0%,100%{opacity:.55}50%{opacity:1}}
+.br{animation:br var(--t,7s) ease-in-out infinite}
+@keyframes dft{from{transform:translateX(-14px)}to{transform:translateX(14px)}}
+.dft{animation:dft var(--t,11s) ease-in-out var(--d,0s) infinite alternate}
+@keyframes aur{from{transform:translate(-40px,10px)}to{transform:translate(50px,-24px)}}
+.aur{animation:aur var(--t,18s) ease-in-out infinite alternate}
+@keyframes pl{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.4);opacity:0}}
+.pl{transform-box:fill-box;transform-origin:center;animation:pl var(--t,3.6s) cubic-bezier(.2,.6,.3,1) var(--d,0s) infinite}
+@keyframes bar{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+.bar{transform-box:fill-box;transform-origin:50% 100%;animation:bar var(--t,1.6s) ease-in-out var(--d,0s) infinite}
+@keyframes swg{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+.swg{transform-box:fill-box;transform-origin:50% 0;animation:swg 4.5s ease-in-out infinite alternate}
+@keyframes emb{0%{transform:translateY(0);opacity:0}12%{opacity:.85}100%{transform:translateY(-300px);opacity:0}}
+.emb{animation:emb var(--t,8s) ease-out var(--d,0s) infinite}
+@keyframes sheen{0%{transform:translateX(-300px)}45%,100%{transform:translateX(1500px)}}
+.sheen{animation:sheen var(--t,9s) ease-in-out var(--d,3s) infinite}
+@keyframes orb{to{stroke-dashoffset:-1000}}
+.orb{stroke-dasharray:90 910;stroke-linecap:round;animation:orb var(--t,12s) linear infinite}
+@keyframes mq{to{stroke-dashoffset:-36}}
+.mq{animation:mq 2.4s linear infinite}
+@keyframes scn{0%{transform:translateY(0);opacity:0}10%,90%{opacity:1}100%{transform:translateY(var(--h,300px));opacity:0}}
+.scn{animation:scn var(--t,7s) ease-in-out infinite}
+@keyframes lit{0%,100%{opacity:.25}50%{opacity:1}}
+.lit{animation:lit var(--t,3s) ease-in-out var(--d,0s) infinite}
+@keyframes hl{0%,12%{transform:scaleX(0)}45%,85%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.hl{transform-box:fill-box;transform-origin:0 50%;animation:hl 7s ease-in-out infinite}
+@keyframes arm{from{transform:rotate(-1.4deg)}to{transform:rotate(1.4deg)}}
+.arm{transform-box:view-box;animation:arm 5s ease-in-out infinite alternate}
+@keyframes scanm{0%,100%{transform:translateX(-22px)}50%{transform:translateX(22px)}}
+.scanm{animation:scanm 3.6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs>
+<radialGradient id="bgp" cx=".85" cy=".1" r="1.1"><stop offset="0" stop-color="#151b2b"/><stop offset="1" stop-color="#090b11"/></radialGradient>
+<radialGradient id="gB"><stop offset="0" stop-color="#2a54c8" stop-opacity=".55"/><stop offset="1" stop-color="#2a54c8" stop-opacity="0"/></radialGradient>
+<radialGradient id="gE"><stop offset="0" stop-color="#be2828" stop-opacity=".42"/><stop offset="1" stop-color="#be2828" stop-opacity="0"/></radialGradient>
+<radialGradient id="gO"><stop offset="0" stop-color="#d95307" stop-opacity=".25"/><stop offset="1" stop-color="#d95307" stop-opacity="0"/></radialGradient>
+<radialGradient id="gG"><stop offset="0" stop-color="#c4a76e" stop-opacity=".24"/><stop offset="1" stop-color="#c4a76e" stop-opacity="0"/></radialGradient>
+<radialGradient id="gL"><stop offset="0" stop-color="#c9a7e6" stop-opacity=".32"/><stop offset="1" stop-color="#c9a7e6" stop-opacity="0"/></radialGradient>
+<radialGradient id="gM"><stop offset="0" stop-color="#7fd3c5" stop-opacity=".22"/><stop offset="1" stop-color="#7fd3c5" stop-opacity="0"/></radialGradient>
+<radialGradient id="gP"><stop offset="0" stop-color="#f3cfae" stop-opacity=".22"/><stop offset="1" stop-color="#f3cfae" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient>
+<linearGradient id="lab" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3cfae"/><stop offset=".5" stop-color="#c9a7e6"/><stop offset="1" stop-color="#7fd3c5"/></linearGradient>
+<linearGradient id="goldv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e3b5"/><stop offset=".55" stop-color="#d4b87c"/><stop offset="1" stop-color="#a88a52"/></linearGradient>
+<linearGradient id="sg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff2cf" stop-opacity="0"/><stop offset=".5" stop-color="#fff2cf" stop-opacity=".85"/><stop offset="1" stop-color="#fff2cf" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+<pattern id="scan" width="4" height="6" patternUnits="userSpaceOnUse"><rect width="4" height="3" fill="#000" fill-opacity=".2"/></pattern>
+<linearGradient id="pf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e3b5"/><stop offset=".5" stop-color="#d4b87c"/><stop offset="1" stop-color="#b3935a"/></linearGradient><clipPath id="pc"><rect width="213" height="64" rx="32.0"/></clipPath></defs><rect x="1" y="1" width="211" height="62" rx="31.0" fill="url(#pf)"/><g clip-path="url(#pc)"><g class="sheen" style="--t:6s;--d:1s"><rect x="0" y="-10" width="60" height="84" fill="url(#sg)" transform="skewX(-20)" opacity=".7"/></g></g><g transform="translate(44 32.0)" fill="none" stroke="#0c0f16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle r="11"/><ellipse rx="4.6" ry="11"/><path d="M-11 0H11"/></g><text x="74" y="40.5" font-family="'g500',Arial,sans-serif" font-size="24" fill="#0c0f16" >Portfolio</text></svg>

@@ -1,50 +1,46 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Chookiat Kainta, Full-Stack Developer. A crescent moon rises over ink wind lines. Open to work, remote preferred, based in Thailand.">
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="assets/manifesto.svg" width="100%" alt="I code with an artistic mindset, and I approach drawing with a planner's mindset.">
-</p>
+<a href="https://fukusanadev.vercel.app"><img src="assets/hero.svg" alt="Chookiat Kainta, Full-Stack Developer. Open to work." width="100%"></a>
 
-<p align="center">
-  <a href="https://play-bleachdle.vercel.app"><img src="assets/work-bleachdle.svg" width="100%" alt="Bleachdle: a fan-made Bleach guessing game in six modes. Live."></a>
-  <a href="https://readlogify.vercel.app"><img src="assets/work-logify.svg" width="100%" alt="Logify: a home for writers where every story has a sound. Live."></a>
-  <a href="https://fukusanadev.vercel.app"><img src="assets/work-mayday.svg" width="100%" alt="Mayday Garment Store: ordering and inventory for a small clothing store."></a>
-  <a href="https://fukusanadev.vercel.app"><img src="assets/work-eligibility.svg" width="100%" alt="Student Eligibility Lookup for 3,000+ students at SUT."></a>
-</p>
+<a href="https://fukusanadev.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44"></a>&nbsp;
+<a href="mailto:kaintachookiat@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="44"></a>&nbsp;
+<a href="https://play-bleachdle.vercel.app"><img src="assets/btn-bleachdle.svg" alt="Bleachdle" height="44"></a>&nbsp;
+<a href="https://readlogify.vercel.app"><img src="assets/btn-logify.svg" alt="Logify" height="44"></a>
 
-<p align="center">
-  <sub>Bleachdle <a href="https://play-bleachdle.vercel.app">play</a> and <a href="https://github.com/flugika/bleachdle">code</a> &nbsp;|&nbsp; Logify <a href="https://readlogify.vercel.app">open</a> and <a href="https://github.com/flugika/Logify">code</a> &nbsp;|&nbsp; More in my <a href="https://fukusanadev.vercel.app">portfolio</a></sub>
-</p>
+<img src="assets/manifesto.svg" alt="I code with an artistic mindset, and I approach drawing with a planner's mindset." width="100%">
 
-<p align="center">
-  <img src="profile-3d-contrib/city.svg" width="100%" alt="A 3D city of my GitHub contributions. Each building is a day, and taller means more contributions.">
-</p>
+<img src="assets/h-work.svg" alt="Selected work" width="100%">
 
-<p align="center">
-  <img src="assets/craft.svg" width="100%" alt="Interface: Next.js, React, TypeScript, Tailwind CSS, Zustand, Redux, Material UI. Server: Go, Node.js, REST APIs, Google Apps Script, Gemini API. Data: PostgreSQL, Supabase, MySQL, RBAC. Delivery: Vitest, Playwright, GitHub Actions, Docker, Vercel, Git.">
-</p>
+<a href="https://play-bleachdle.vercel.app"><img src="assets/bleachdle.svg" alt="Bleachdle, a fan-made guessing game in six modes." width="100%"></a>
 
-<p align="center">
-  <img src="assets/timeline.svg" width="100%" alt="December 2024 joins TCC Technology. October 2025 leaves TCC. January 2026 freelance begins. June 2026 Bleachdle begins. October 2026 Logify rebuilt. December 2026 Logify goes live.">
-</p>
+<a href="https://readlogify.vercel.app"><img src="assets/logify.svg" alt="Logify, a home for writers where every story has a sound." width="100%"></a>
 
-<p align="center">
-  <img src="assets/gallery.svg" width="100%" alt="Selected drawings: a black-and-white ink illustration, university event artwork, and portrait series.">
-</p>
+<img src="assets/mayday.svg" alt="Mayday Garment Store, ordering and inventory on Google Apps Script." width="100%">
 
-<p align="center">
-  <sub>Fan art depicts characters owned by their respective rights holders.</sub>
-</p>
+<img src="assets/eligibility.svg" alt="Student Eligibility Lookup for FESUTCS, SUT." width="100%">
 
-<p align="center">
-  <img src="assets/closing.svg" width="100%" alt="Open to Full-Stack and Software Engineer roles. kaintachookiat@gmail.com, fukusanadev.vercel.app.">
-</p>
+<sub>Bleachdle <a href="https://play-bleachdle.vercel.app">play</a> and <a href="https://github.com/flugika/bleachdle">code</a> | Logify <a href="https://readlogify.vercel.app">open</a> and <a href="https://github.com/flugika/Logify">code</a> | More in my <a href="https://fukusanadev.vercel.app">portfolio</a></sub>
 
-<p align="center">
-  <a href="https://fukusanadev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-fukusanadev.vercel.app-c4a76e?style=flat-square&labelColor=0c0f16" alt="Portfolio"></a>
-  <a href="mailto:kaintachookiat@gmail.com"><img src="https://img.shields.io/badge/Email-kaintachookiat@gmail.com-c4a76e?style=flat-square&labelColor=0c0f16" alt="Email"></a>
-</p>
+<img src="assets/h-activity.svg" alt="Activity" width="100%">
+
+<img src="profile-3d-contrib/city.svg" alt="GitHub contributions rendered as a 3D city" width="100%">
+
+<img src="assets/craft.svg" alt="What I build with" width="100%">
+
+<img src="assets/timeline.svg" alt="Timeline from December 2024 to December 2026" width="100%">
+
+<a href="https://drive.google.com/drive/folders/10gCZcX-XH6HtCvvsKd54CJgzlitRhKZN"><img src="assets/gallery.svg" alt="Drawing. Selected digital artwork. Click to open the full collection." width="100%"></a>
+
+<a href="https://drive.google.com/drive/folders/10gCZcX-XH6HtCvvsKd54CJgzlitRhKZN"><img src="assets/cta-drive.svg" alt="More artwork on Google Drive" height="56"></a>
+
+<sub>Fan art depicts characters owned by their respective rights holders.</sub>
+
+<a href="mailto:kaintachookiat@gmail.com"><img src="assets/closing.svg" alt="Open to Full-Stack and Software Engineer roles." width="100%"></a>
+
+<a href="mailto:kaintachookiat@gmail.com"><img src="assets/cta-email.svg" alt="Email me at kaintachookiat@gmail.com" height="64"></a>&nbsp;
+<a href="https://fukusanadev.vercel.app"><img src="assets/cta-portfolio.svg" alt="View portfolio at fukusanadev.vercel.app" height="64"></a>
+
+</div>
 
 <details>
 <summary>About me, as plain text</summary>
