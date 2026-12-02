@@ -1,68 +1,60 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Chookiat (fukusan), Full-Stack Developer. A 3 by 3 isometric puzzle cube beside the path from idea to plan to design to build.">
+  <img src="assets/hero.svg" width="100%" alt="Chookiat Kainta, Full-Stack Developer. A crescent moon rises over ink wind lines. Open to work, remote preferred, based in Thailand.">
 </p>
 
 <p align="center">
-  <a href="https://fukusanadev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-fukusanadev.vercel.app-2f4f3a?style=for-the-badge" alt="Portfolio"></a>
-  <a href="mailto:kaintachookiat@gmail.com"><img src="https://img.shields.io/badge/Email-kaintachookiat@gmail.com-ff7a3d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="assets/manifesto.svg" width="100%" alt="I code with an artistic mindset, and I approach drawing with a planner's mindset.">
 </p>
 
 <p align="center">
-  <img src="assets/card.svg" width="100%" alt="Developer card: Next.js, Go and PostgreSQL as the signature stack. Six game modes in Bleachdle, a B2B platform at TCC Technology, four products built, open to work.">
-</p>
-
-## About me
-
-I'm a Full-Stack Developer from Thailand with a strong visual and creative background. I enjoy taking a scattered idea, planning it, designing the experience, and building it into a working product.
-
-My interest in computers started in childhood, but I first learned real programming at university (B.Eng. Computer Engineering, Suranaree University of Technology). Since then I've worked on an enterprise B2B platform at TCC Technology, delivered freelance projects end to end, and keep building my own products in my free time.
-
-<p align="center">
-  <img src="assets/mindset.svg" width="100%" alt="Code borrows an artistic mindset from drawing. Drawing borrows a planner's mindset from code.">
-</p>
-
-## What I've built
-
-<p align="center">
-  <a href="https://play-bleachdle.vercel.app"><img src="assets/project-bleachdle.svg" width="49%" alt="Bleachdle: a fan-made Bleach guessing game with six modes."></a>
-  <a href="https://github.com/flugika/Logify"><img src="assets/project-logify.svg" width="49%" alt="Logify: a writing and reading platform, in development."></a>
-  <a href="https://fukusanadev.vercel.app"><img src="assets/project-mayday.svg" width="49%" alt="Mayday Garment Store: web ordering and inventory system, client project."></a>
-  <a href="https://fukusanadev.vercel.app"><img src="assets/project-eligibility.svg" width="49%" alt="Student Eligibility Lookup for SUT Institute of Engineering."></a>
+  <a href="https://play-bleachdle.vercel.app"><img src="assets/work-bleachdle.svg" width="100%" alt="Bleachdle: a fan-made Bleach guessing game in six modes. Live."></a>
+  <a href="https://readlogify.vercel.app"><img src="assets/work-logify.svg" width="100%" alt="Logify: a home for writers where every story has a sound. Live."></a>
+  <a href="https://fukusanadev.vercel.app"><img src="assets/work-mayday.svg" width="100%" alt="Mayday Garment Store: ordering and inventory for a small clothing store."></a>
+  <a href="https://fukusanadev.vercel.app"><img src="assets/work-eligibility.svg" width="100%" alt="Student Eligibility Lookup for 3,000+ students at SUT."></a>
 </p>
 
 <p align="center">
-  <sub>Bleachdle: <a href="https://play-bleachdle.vercel.app">Play</a> · <a href="https://github.com/flugika/bleachdle">Code</a> &nbsp;|&nbsp; Logify: <a href="https://github.com/flugika/Logify">Code</a> &nbsp;|&nbsp; Mayday and Eligibility Lookup: <a href="https://fukusanadev.vercel.app">Portfolio</a></sub>
+  <sub>Bleachdle <a href="https://play-bleachdle.vercel.app">play</a> and <a href="https://github.com/flugika/bleachdle">code</a> &nbsp;|&nbsp; Logify <a href="https://readlogify.vercel.app">open</a> and <a href="https://github.com/flugika/Logify">code</a> &nbsp;|&nbsp; More in my <a href="https://fukusanadev.vercel.app">portfolio</a></sub>
 </p>
-
-## The city I build
 
 <p align="center">
-  <img src="profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D view of my GitHub contributions. Every building is a day, and taller means more contributions.">
+  <img src="profile-3d-contrib/city.svg" width="100%" alt="A 3D city of my GitHub contributions. Each building is a day, and taller means more contributions.">
 </p>
-
-## Experience
-
-- **Application Developer, TCC Technology**: worked on a B2B supply-chain platform with React, Redux, and Go. Independently owned several assigned features across frontend, backend, and database, including an empty-bottle purchase and return workflow, product-category ordering with drag-and-drop, and a keyboard-only order creation flow.
-- **Freelance Developer**: scoped, designed, built, and delivered client projects end to end.
-
-## Tech stack
 
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Frontend: Next.js, React, TypeScript, JavaScript, Tailwind CSS, Redux, MUI. Backend: Go, Node.js, Python. Data: PostgreSQL, MySQL, Supabase. Tooling: Docker, Vercel, Git, Vitest, Playwright.">
+  <img src="assets/craft.svg" width="100%" alt="Interface: Next.js, React, TypeScript, Tailwind CSS, Zustand, Redux, Material UI. Server: Go, Node.js, REST APIs, Google Apps Script, Gemini API. Data: PostgreSQL, Supabase, MySQL, RBAC. Delivery: Vitest, Playwright, GitHub Actions, Docker, Vercel, Git.">
 </p>
 
-## Currently working on
+<p align="center">
+  <img src="assets/timeline.svg" width="100%" alt="December 2024 joins TCC Technology. October 2025 leaves TCC. January 2026 freelance begins. June 2026 Bleachdle begins. October 2026 Logify rebuilt. December 2026 Logify goes live.">
+</p>
 
-- 🎮 Improving **Bleachdle**: mobile responsiveness, dataset accuracy, a low-effects mode, and more game modes
-- ✍️ Building **Logify**: editor, music integration, Share Story, and community features
-- 🤖 An AI sales follow-up tool and a web QA tool for production-readiness checks
+<p align="center">
+  <img src="assets/gallery.svg" width="100%" alt="Selected drawings: a black-and-white ink illustration, university event artwork, and portrait series.">
+</p>
 
-## Beyond code
+<p align="center">
+  <sub>Fan art depicts characters owned by their respective rights holders.</sub>
+</p>
 
-🎨 Digital illustration · 🎸 Guitar · ✍️ Writing · 🧊 Speedcubing · 🎮 Soulslike games · 📺 Anime and film analysis
+<p align="center">
+  <img src="assets/closing.svg" width="100%" alt="Open to Full-Stack and Software Engineer roles. kaintachookiat@gmail.com, fukusanadev.vercel.app.">
+</p>
 
-## Open to work
+<p align="center">
+  <a href="https://fukusanadev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-fukusanadev.vercel.app-c4a76e?style=flat-square&labelColor=0c0f16" alt="Portfolio"></a>
+  <a href="mailto:kaintachookiat@gmail.com"><img src="https://img.shields.io/badge/Email-kaintachookiat@gmail.com-c4a76e?style=flat-square&labelColor=0c0f16" alt="Email"></a>
+</p>
 
-Looking for Full-Stack Developer or Software Engineer roles, preferably in product teams. Remote preferred, open to hybrid or on-site, based in Thailand and open to relocation.
+<details>
+<summary>About me, as plain text</summary>
 
-📫 **kaintachookiat@gmail.com** · 🌐 [fukusanadev.vercel.app](https://fukusanadev.vercel.app)
+I'm a Full-Stack Developer from Thailand with a strong visual and creative background. I take a loosely formed idea, give it structure through planning and system design, and follow it through to a working feature: UX/UI, frontend, backend, database, and testing.
+
+I studied Computer Engineering at Suranaree University of Technology (B.Eng., 2025). I worked for nearly a year as an Application Developer at TCC Technology on a B2B supply-chain platform (React, Redux, Go, MySQL), where I owned several large features end to end under senior guidance. Since January 2026 I have been freelancing and building my own products, Bleachdle and Logify.
+
+Outside code: digital illustration, guitar, writing, speedcubing, Soulslike games, and anime and film analysis.
+
+Currently building an AI sales follow-up tool and a web QA tool for production-readiness checks.
+
+</details>
