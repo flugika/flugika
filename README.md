@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://fukusanadev.vercel.app"><img src="assets/hero.svg" alt="Chookiat Kainta, Full-Stack Developer. Open to work." width="100%"></a>
+<a href="https://fukusanadev.vercel.app"><img src="assets/hero.svg" alt="Chookiat Kainta, Full-Stack Developer. Open to work, remote preferred, based in Thailand." width="100%"></a>
 
 <a href="https://fukusanadev.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44"></a>&nbsp;
 <a href="mailto:kaintachookiat@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="44"></a>&nbsp;
@@ -9,21 +9,17 @@
 
 <img src="assets/manifesto.svg" alt="I code with an artistic mindset, and I approach drawing with a planner's mindset." width="100%">
 
-<img src="assets/h-work.svg" alt="Selected work" width="100%">
+<a href="https://play-bleachdle.vercel.app"><img src="assets/bleachdle.svg" alt="Bleachdle, a fan-made guessing game in six modes. Live." width="100%"></a>
 
-<a href="https://play-bleachdle.vercel.app"><img src="assets/bleachdle.svg" alt="Bleachdle, a fan-made guessing game in six modes." width="100%"></a>
+<a href="https://readlogify.vercel.app"><img src="assets/logify.svg" alt="Logify, a home for writers where every story has a sound. Live." width="100%"></a>
 
-<a href="https://readlogify.vercel.app"><img src="assets/logify.svg" alt="Logify, a home for writers where every story has a sound." width="100%"></a>
+<a href="https://fukusanadev.vercel.app"><img src="assets/mayday.svg" alt="Mayday Garment Store, ordering and inventory on Google Apps Script." width="100%"></a>
 
-<img src="assets/mayday.svg" alt="Mayday Garment Store, ordering and inventory on Google Apps Script." width="100%">
-
-<img src="assets/eligibility.svg" alt="Student Eligibility Lookup for FESUTCS, SUT." width="100%">
+<a href="https://fukusanadev.vercel.app"><img src="assets/eligibility.svg" alt="Student Eligibility Lookup for FESUTCS, SUT." width="100%"></a>
 
 <sub>Bleachdle <a href="https://play-bleachdle.vercel.app">play</a> and <a href="https://github.com/flugika/bleachdle">code</a> | Logify <a href="https://readlogify.vercel.app">open</a> and <a href="https://github.com/flugika/Logify">code</a> | More in my <a href="https://fukusanadev.vercel.app">portfolio</a></sub>
 
-<img src="assets/h-activity.svg" alt="Activity" width="100%">
-
-<img src="profile-3d-contrib/city.svg" alt="GitHub contributions rendered as a 3D city" width="100%">
+<img src="profile-3d-contrib/city.svg" alt="My GitHub contributions rendered as a 3D city" width="100%">
 
 <img src="assets/craft.svg" alt="What I build with" width="100%">
 
